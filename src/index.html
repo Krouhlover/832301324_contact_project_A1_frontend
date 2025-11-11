@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>📞 Contacts Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📇 Contacts Management System</h1>
+
+  <div id="form-container">
+    <h2>Add / Update Contact</h2>
+    <form id="contactForm">
+      <input type="hidden" id="contactId">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="text" id="phone" placeholder="Phone" required>
+      <input type="email" id="email" placeholder="Email">
+      <input type="text" id="note" placeholder="Note">
+      <button type="submit">Save Contact</button>
+      <button type="button" id="resetBtn">Reset</button>
+    </form>
+  </div>
+
+  <div id="list-container">
+    <h2>All Contacts</h2>
+    <table id="contactsTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Email</th>
+          <th>Note</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

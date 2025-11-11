@@ -1,0 +1,17 @@
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Node / build (预留，若后续引入构建工具可直接复用)
+node_modules/
+dist/
+build/
+.cache/
+
+# Env / secrets
+.env
+.env.*
+
+
